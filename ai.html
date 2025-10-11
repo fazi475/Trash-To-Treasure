@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrashToTreasure - AI Transformer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- ICON LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- BOOTSTRAP LINK -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- JQuery LINK -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="content">
+            <div class="logo">
+                <span>T</span>
+                <span>r</span>
+                <span>a</span>
+                <span>s</span>
+                <span>h</span>
+                <span>T</span>
+                <span>o</span>
+                <span>T</span>
+                <span>r</span>
+                <span>e</span>
+                <span>a</span>
+                <span>s</span>
+                <span>u</span>
+                <span>r</span>
+                <span>e</span>
+            </div>
+            <p class="description">Discover how creative minds around the world are transforming waste into beautiful, functional treasures. Join the global upcycling movement!</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    <img src="images/logo.PNG" alt="" class="logo-i">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="index.html#global">Gallery</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="impact.html">Impact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link activee" href="ai.html">AI Transformer</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="tutorial.html">Tutorials</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Feedback</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ------------------------------- AI FUNCTIONALITY ------------------------------- -->
+  <section class="ai" id="ai">
+    <div class="ai-container">
+        <h2>AI Upcycling Assistant</h2>
+        <div class="box">
+            <h3>Get Personalized Upcycling Ideas</h3>
+            <div class="upload" id="uploadContainer">
+                <div class="upload-content" id="uploadContent">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                </div>
+                <div class="uploaded-content" id="uploadedContent">
+                    <img id="preview" alt="Uploaded image">
+                    <button class="change-image-btn" id="changeImage">Change Image</button>
+                </div>
+                <input type="file" id="upload" accept="image/*">
+            </div>
+            <div class="error-message" id="uploadError">Please upload an image</div>
+            
+            <h3>Select the trash type:</h3>
+            <select id="trashName">
+                <option value="">-- Select Trash --</option>
+                <option value="plastic-bottle">Plastic Bottle</option>
+                <option value="can">Can</option>
+                <option value="glass-bottle">Glass Bottle</option>
+                <option value="paper">Paper</option>
+                <option value="cardboard">Cardboard</option>
+                <option value="clothes">Clothes</option>
+            </select>
+            <div class="error-message" id="selectError">Please select a trash type</div>
+            <br> <br>
+            
+            <button class="button" id="generate">Generate Ideas</button>
+            <div class="output text-danger" id="output"></div>
+            <div id="results"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ------------------------------- FOOTER ------------------------------- -->
+ <footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-3">
+        <h3>TrashToTreasure</h3>
+        <hr>
+        <p>Transforming waste into wonder, one creative idea at a time. Join our global movement to reduce, reuse, and reimagine.</p>
+      </div>
+      
+      <div class="col-md-2"></div>
+
+      <div class="col-md-4">
+        <h3>Explore</h3>
+        <hr>
+        <ul>
+          <li><a href="index.html#global">Gallery</a></li>
+          <li><a href="ai.html">AI Transformer</a></li>
+          <li><a href="tutorial.html">Tutorials</a></li>
+          <li><a href="index.html#impact">Impact</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-md-3">
+        <h3>Social Links</h3>
+        <hr>
+        <div class="social-links">
+          <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.pinterest.com/" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+          <a href="https://www.youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>&copy; 2023 TrashToTreasure. All rights reserved.</p>
+      </div>
+    
+    </div>
+  </div>
+ </footer>
+
+</body>
+</html>
+
+<script>
+let uploadContainer = document.getElementById("uploadContainer");
+let uploadInput = document.getElementById("upload");
+let uploadContent = document.getElementById("uploadContent");
+let uploadedContent = document.getElementById("uploadedContent");
+let previewImg = document.getElementById("preview");
+let changeImageBtn = document.getElementById("changeImage");
+let generateBtn = document.getElementById("generate");
+let trashSelect = document.getElementById("trashName");
+let uploadError = document.getElementById("uploadError");
+let selectError = document.getElementById("selectError");
+let imageUploaded = false;
+
+uploadContainer.addEventListener("click", function(e) {
+    if (e.target !== changeImageBtn) {
+        uploadInput.click();
+    }
+});
+
+changeImageBtn.addEventListener("click", function(e) {
+    e.stopPropagation(); 
+    uploadInput.click();
+});
+
+uploadInput.addEventListener("change", function(e) {
+    let file = e.target.files[0];
+    if (file) {
+        let reader = new FileReader();
+        reader.onload = function(event) {
+            previewImg.src = event.target.result;
+            previewImg.style.display = "block";
+            
+            uploadContent.style.display = "none";
+            uploadedContent.style.display = "flex";
+            
+            uploadContainer.classList.remove("error");
+            uploadError.style.display = "none";
+            imageUploaded = true;
+        };
+        reader.readAsDataURL(file);
+    }
+});
+
+trashSelect.addEventListener("change", function() {
+    if (this.value) {
+        this.classList.remove("error");
+        selectError.style.display = "none";
+    }
+});
+
+let recycleData = {
+    "plastic-bottle": [
+        {
+            steps: ["Cut a plastic bottle in half", "Make drainage holes at the bottom", "Add soil & plant seeds"],
+            image: "images/plantplastic.jpg",
+            name: "Flower Pot / Mini Planter"
+        },
+        {
+            steps: ["Cut small windows in the sides of a bottle", "Insert wooden spoons or sticks as perches", "Fill with bird seeds"],
+            image: "images/birdplastic.jpg",
+            name: "Bird Feeder"
+        },
+        {
+            steps: ["Cut off the top neatly", "Decorate with paint, fabric, or paper", "Use it to store pens, brushes, or tools"],
+            image:  "Pencil Holder / Desk Organizer",
+            name: "Pencil Holder / Desk Organizer"
+        }
+    ],
+    "can": [
+        {
+            steps: ["Rinse the can", "Remove label", "Fill with water and freeze it", "Use a nail/hammer to punch small holes in patterns", "Paint or spray-paint it", "Place a candle/LED light inside"],
+            image: "images/Tin Can Lanterns.jpg",
+            name: "Tin Can Lanterns 🕯️"
+        },
+        {
+            steps: ["Collect several cans of different sizes", "Paint and decorate them", "Use strings, beads, and small bells to hang them together", "Suspend from a stick or ring"],
+            image: "images/Tin Can Wind Chimes.jpg",
+            name: "Tin Can Wind Chimes 🎶"
+        },
+        {
+            steps: ["Wash and remove sharp edges", "Paint or wrap with fabric/twine", "Drill small drainage holes at the bottom", "Fill with soil and plant flowers or herbs"],
+            image:"images/Tin Can Planters.jpg",
+            name: "Tin Can Planters 🌱"
+        }
+    ],
+    "glass-bottle": [
+        {
+            steps: ["Clean bottle thoroughly", "Decorate with paints or lights", "Use as a night lamp or mood light"],
+            image: "images/Glass Bottle Lamp.jpg",
+            name: "Glass Bottle Lamp 💡"
+        },
+        {
+            steps: ["Cut the bottle using a glass cutter", "Sand the edges to remove sharpness", "Use as a vase for flowers or self-watering planter"],
+            image: "images/Glass Bottle Vase.jpg",
+            name: "Glass Bottle Vase / Planter 🌸🌱"
+        },
+        {
+            steps: ["Break bottles carefully into small pieces", "Smooth the edges", "Arrange the pieces in cement to create a mosaic pattern"],
+            image: "images/Mosaic Garden Path Decoration.jpg",
+            name: "Mosaic / Garden Path Decoration 🎨"
+        }
+    ],
+    "paper": [
+        {
+            steps: ["Shred waste paper into small pieces", "Mix with water to make pulp", "Dry flat to form recycled sheets"],
+            image:"images/Recycled Handmade Paper.jpeg",
+            name: "Recycled Handmade Paper ✨"
+        },
+        {
+            steps: ["Make pulp like in handmade paper", "Mix in small seeds", "Spread onto mesh and dry"],
+            image: "images/Seed Paper (Eco-Friendly Plantable Paper).jpg",
+            name: "Seed Paper (Eco-Friendly Plantable Paper) 🌱"
+        },
+        {
+            steps: ["Cut paper into strips", "Dip in glue-water mixture", "Layer onto a balloon or mold", "Let dry and paint"],
+            image:"images/Paper Mache Crafts.jpg",
+            name: "Paper Mache Crafts 🎭"
+        }
+    ],
+    "cardboard": [
+        {
+            steps: ["Layer multiple sheets of cardboard for strength", "Cut into desired shapes", "Glue and reinforce with tape"],
+            image: "images/Cardboard Furniture.jpg",
+            name: "Cardboard Furniture / Crafts 🛋️"
+        },
+        {
+            steps: ["Cut and reshape large cardboard boxes", "Tape/glue into drawer dividers", "Decorate with wrapping paper or paint"],
+            image:"images/Storage Organizers.webp",
+            name: "Storage / Organizers 📦"
+        },
+        {
+            steps: ["Tear cardboard into small pieces", "Soak or dampen it to soften", "Mix into a compost pile"],
+            image: "images/Compost Material.jpg",
+            name: "Compost Material 🌱"
+        }
+    ],
+    "clothes": [
+        {
+            steps: ["Cut old cotton t-shirts into smaller pieces", "Hem edges if needed", "Use for dusting or cleaning surfaces"],
+            image:"images/Turn into Cleaning Rags 🧽.jpg",
+            name: "Turn into Cleaning Rags 🧽"
+        },
+        {
+            steps: ["Take old jeans, shirts, or fabric pieces", "Stitch or tie them into bag shapes", "Add handles from sleeves or fabric strips"],
+            image: "images/DIY Tote Bags.webp",
+            name: "DIY Tote Bags / Pouches 🛍️"
+        },
+        {
+            steps: ["Collect old clothes of different colors", "Cut them into square patches", "Sew them together into a quilt or pillow cover"],
+            image:  "images/Upcycled Home Decor.jpg",
+            name: "Upcycled Home Decor / Quilts 🛏️"
+        }
+    ],
+};
+
+generateBtn.addEventListener("click", processTrash);
+
+function processTrash() {
+    let trashName = trashSelect.value;
+    let resultsDiv = document.getElementById("results");
+    let outputDiv = document.getElementById("output");
+    let hasError = false;
+    
+    uploadContainer.classList.remove("error");
+    uploadError.style.display = "none";
+    trashSelect.classList.remove("error");
+    selectError.style.display = "none";
+    
+    if (!imageUploaded) {
+        uploadContainer.classList.add("error");
+        uploadError.style.display = "block";
+        hasError = true;
+    }
+
+            
+    if (!trashName) {
+        trashSelect.classList.add("error");
+        selectError.style.display = "block";
+        hasError = true;
+    }
+    
+    if (hasError) {
+        return;
+    }
+    generateBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Generating...';
+    generateBtn.disabled = true;
+    
+    setTimeout(() => {
+    if (trashName && recycleData[trashName]) {
+        resultsDiv.style.display = "block";
+        outputDiv.textContent = ""; 
+        resultsDiv.innerHTML = "<h3>Recycling Suggestions:</h3>";
+        
+        recycleData[trashName].forEach(option => {
+            let itemHTML = `<div class="result-item">
+                <h4>${option.name}</h4>
+                <ul>${option.steps.map(step => `<li>${step}</li>`).join("")}</ul>
+                <img src="${option.image}" alt="${option.name}">
+                </div>
+                `;
+                resultsDiv.innerHTML += itemHTML;
+            });
+        } else {
+            resultsDiv.style.display = "none";
+        }
+        generateBtn.innerHTML = 'Generate Ideas';
+        generateBtn.disabled = false;
+    }, 1500);
+}
+</script>
